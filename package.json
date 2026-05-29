@@ -1,0 +1,25 @@
+{
+  "name": "@makepay/framer",
+  "version": "0.1.0",
+  "description": "Framer Code Component and relay for MakePay hosted checkout.",
+  "license": "MIT",
+  "type": "module",
+  "main": "server/relay.js",
+  "scripts": {
+    "start": "node server/relay.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "framer",
+    "payments",
+    "checkout",
+    "webhooks",
+    "react"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
